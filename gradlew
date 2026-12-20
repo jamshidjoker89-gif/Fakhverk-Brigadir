@@ -14,3 +14,4 @@ exec "$JAVACMD" -Xmx64m -Xms64m \
   "-Dorg.gradle.appname=gradlew" \
   -classpath "$CLASSPATH" \
   org.gradle.wrapper.GradleWrapperMain "$@"
+  
